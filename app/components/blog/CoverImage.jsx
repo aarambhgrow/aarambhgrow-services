@@ -6,7 +6,7 @@ import Image from "next/image";
   Post cover. Shows the image when it exists in /public, otherwise a branded
   placeholder, so a post can go live before its image is ready.
 */
-const hasFile = (src) => Boolean(src) && fs.existsSync(path.join(process.cwd(), "public", src));
+export const hasFile = (src) => Boolean(src) && fs.existsSync(path.join(process.cwd(), "public", src));
 
 export default function CoverImage({ src, alt, label, sizes = "100vw", priority = false, className = "" }) {
   return (

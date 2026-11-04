@@ -1,0 +1,198 @@
+STATUS: DRAFT - NOT READY TO PUBLISH. A qualified professional must check it first (see the list at the end).
+Planned publish date: 5 November 2026
+Facts checked up to: 31 October 2026
+
+SEO DETAILS
+Slug: startup-india-seed-fund-scheme-status-2026
+Category: Startup Funding
+Layout: guide
+Read time: 9 min read
+Primary keyword: Startup India Seed Fund Scheme 2026
+Secondary keywords: SISFS last date, SISFS status, is SISFS open, seed fund for startups India, alternatives to SISFS, startup funding schemes India
+Title options:
+  A (recommended): Startup India Seed Fund Scheme 2026: Is It Still Open, and What Can Founders Do Now?
+  B: SISFS Applications Closed? Current Status and 6 Alternatives for Indian Startups
+  C: Missed the SISFS Deadline? Your Startup Funding Options in 2026
+SEO title: Startup India Seed Fund Scheme 2026: Current Status & Alternatives
+Meta description: Is the Startup India Seed Fund Scheme still open in 2026? See the latest SISFS status, what it offered, and the funding options founders can look at now.
+Excerpt: The last notified date for SISFS applications was 31 May 2026. Here is what that means, what we could not confirm, and where founders can look next.
+Cover image needed: /blog/startup-india-seed-fund-scheme-status-2026/cover.png
+
+
+# Startup India Seed Fund Scheme 2026: Is It Still Open, and What Can Founders Do Now?
+
+As of the end of October 2026, treat the Startup India Seed Fund Scheme (SISFS) as closed to new startup applications. The official portal notice gave 31 May 2026 as the last date for startups to apply, and 30 June 2026 for incubators to finish selecting startups. We could not find an official notice of a new application round.
+
+This guide is for early-stage founders who were planning to apply, or who have been told the scheme is still open. It explains what SISFS offered, what we could not confirm, and which other funding routes may suit your stage.
+
+KEY TAKEAWAYS
+- Last date for startups to apply, per the portal notice: 31 May 2026.
+- Startups already selected may still receive funds from their incubator in stages.
+- One report says the scheme was extended to March 2028, but we could not confirm this from an official source.
+- SISFS offered up to ₹20 lakh as a grant and up to ₹50 lakh as debt or convertible instruments.
+- Your realistic next step depends on your stage: state schemes and incubators, loans, or investors.
+
+## Contents
+- What SISFS was
+- Current status
+- If you were already selected
+- Other funding options
+- Choosing by stage
+- What to prepare now
+- Warning signs
+- FAQs
+
+
+## What Was the Startup India Seed Fund Scheme?
+
+SISFS is a central government scheme with a total outlay of ₹945 crore. It did not pay startups directly. The money went through incubators approved by the Department for Promotion of Industry and Internal Trade (DPIIT), and those incubators selected the startups.
+
+| Stage | Support offered | Form of support |
+| Proof of concept and prototype work | Up to ₹20 lakh | Grant, released in stages |
+| Market entry and scaling | Up to ₹50 lakh | Debt or convertible instruments |
+| Support to each incubator | Up to ₹5 crore | Paid in instalments for its group of startups |
+
+
+## Is SISFS Open for Applications Right Now?
+
+Here is what we found, and how much weight to give each point:
+
+| Source | What it says | How to treat it |
+| Official SISFS portal notice | Startups' last date was 31 May 2026. Incubators to complete selection by 30 June 2026 | The strongest evidence we found |
+| Status guides from 2026 | Applications closed, and no new round announced | Fits the portal notice |
+| One current-affairs website | Scheme extended to March 2028, with ₹1,000 crore more | Not confirmed by any official source we found |
+
+So do not plan your cash flow around SISFS. Check the official portal at seedfund.startupindia.gov.in before relying on any article, including this one. If a new round opens, we will update this page.
+
+
+## What If Your Startup Was Already Selected?
+
+Being selected before the deadline is different from applying now. Reports say disbursements to selected startups are continuing through their incubators, in stages linked to milestones.
+
+If this is your situation:
+
+- Ask your incubator for the next milestone and payment date in writing.
+- Keep your bills, reports and bank records ready, as later stages depend on them.
+- Keep the startup's details current on the portal.
+- Talk to your incubator early if a milestone is slipping.
+
+
+## What Are the Alternatives to SISFS?
+
+None of these is an exact replacement. Some are loans, and some require you to give up a share of your company.
+
+| Option | What it is | Best for | What to watch |
+| State startup schemes | Seed grants or support from state governments | Founders with a strong local base | Rules differ by state, and some do not allow you to combine grants |
+| Incubator and accelerator programmes | Small funding, mentoring and networks | Very early teams | May take a small equity stake |
+| Angel investors | Equity funding from individuals | Teams with early traction | You give up ownership |
+| Mudra loan | Collateral-free loan up to ₹20 lakh | Small businesses with income to repay | The upper tier is only for repeat borrowers |
+| CGTMSE-backed loan | Bank loan with a credit guarantee | Registered MSMEs with a bankable plan | The bank still makes the decision |
+| PMEGP | Bank loan with margin money subsidy | First-time micro enterprises | Check current status, and existing units generally do not qualify |
+| Credit Guarantee Scheme for Startups | Guarantee support for loans to recognised startups | Startups with some revenue | Loans go through member lenders, not directly |
+
+You may also hear about the Startup India Fund of Funds 2.0, a ₹10,000 crore scheme. It invests in registered Alternative Investment Funds, not in startups directly. So a founder would approach those funds, not the government.
+
+To understand the loan options better, read our guides on [CGTMSE vs Mudra](/blogs/cgtmse-vs-mudra-loan) and [the CGTMSE loan scheme](/blogs/cgtmse-loan-scheme-2026).
+
+
+## Which Option Fits Your Stage?
+
+| Your stage | Start by looking at |
+| Idea only, no prototype | Incubators, accelerators and state schemes |
+| Prototype ready, no revenue | State grants, incubators and angel investors |
+| Early revenue | Mudra or CGTMSE-backed loans, and angel investors |
+| Steady revenue, need working capital | Bank working capital or term loans |
+| New micro unit in manufacturing or services | PMEGP, once you confirm the current status |
+
+Be careful with loans if you have no revenue yet. A loan must be repaid whether or not the product succeeds, and a grant does not carry that risk. Think about how you would repay before you borrow.
+
+
+## What Should You Prepare While You Wait?
+
+Most of this work helps with any route you choose, so it will not go to waste if the scheme stays closed.
+
+CHECKLIST: FUNDING READINESS
+[ ] Register your entity in the right structure
+[ ] Get DPIIT recognition, if your business qualifies
+[ ] Get Udyam registration, if it applies
+[ ] Keep a clean business bank account
+[ ] Prepare a short, honest business plan
+[ ] Build a simple financial projection with your assumptions shown
+[ ] Show what you have built, such as a prototype, pilot or first customers
+[ ] Keep your GST, tax and company filings up to date
+[ ] Record who owns what, especially among co-founders
+
+
+## How to Spot Misleading Funding Offers
+
+Scheme names attract misleading offers, especially after a deadline passes. Be careful if someone:
+
+- Says SISFS is open but cannot show you a current official notice.
+- Guarantees approval, or a fixed amount of funding.
+- Says they have a "government quota" or an inside contact.
+- Asks you to pay a personal account instead of the company's account.
+- Calls themselves a government agency.
+
+Check the facts on the official portal yourself. AarambhGrow is a private consultancy and is not part of any government body. We can help you prepare, but we cannot guarantee any funding decision.
+
+
+## Frequently Asked Questions
+
+### What was the last date to apply for SISFS?
+The official portal notice gave 31 May 2026 as the last date for startups to apply, and 30 June 2026 for incubators to complete selection. We found no official notice of a new round up to the end of October 2026. Check the official SISFS portal for any update.
+
+### Has SISFS been extended to 2028?
+One current-affairs website reported an extension to March 2028, but we could not confirm this from an official source, and later guides still describe applications as closed. Treat it as unconfirmed. Only rely on a notice from DPIIT or the official SISFS portal before making plans.
+
+### How much funding did SISFS offer?
+SISFS offered up to ₹20 lakh as a grant for proof of concept and prototype work, and up to ₹50 lakh as debt or convertible instruments for market entry and scaling. Funds went through approved incubators in stages, not directly from the government as one payment.
+
+### Can I still get money if I was already selected?
+Reports indicate that disbursements to selected startups continue through their incubators, based on milestones. Your agreement and incubator decide the details. Ask your incubator for the next milestone and payment date in writing, and keep your bills and progress reports ready to submit.
+
+### What is the best alternative to SISFS?
+No single option suits every startup. Very early teams may look at state schemes and incubators. Teams with some traction may approach angel investors. Businesses with income to repay a loan may consider Mudra or a CGTMSE-backed bank loan. Your stage and repayment ability should decide this.
+
+### Can AarambhGrow guarantee startup funding?
+No. Funding decisions rest with the relevant incubator, investor, bank or government body. AarambhGrow can help you assess your options and prepare your documents and business plan, so that you approach the right source with a clearer application.
+
+
+## Final Takeaway
+
+Plan as if the Startup India Seed Fund Scheme is closed until an official notice says otherwise. Use this time to prepare your business and look at the options that fit your stage. That preparation will help you whichever funding route you take, and if a new round does open, you will be ready to apply.
+
+CALL TO ACTION
+Heading: Not sure which funding route fits your startup?
+Text: AarambhGrow can review your stage and plans, then help you prepare for the options that suit you.
+Button: Explore startup funding support
+Link: /services/seed-funding-access
+Other links to add in the text: /services/sisfs, /services/startup-seed-fund, /services/government-grants
+
+
+## Sources
+
+This article is educational and should not be treated as a substitute for financial, legal or tax advice. Scheme status, limits and rules can change. Review the latest official notices before applying.
+
+- Official SISFS portal: https://seedfund.startupindia.gov.in/
+- Startup India: https://www.startupindia.gov.in/
+- SISFS current status, Growthora: https://growthora.co.in/blog/sisfs-seed-fund-scheme-2026
+- Extension report, not officially confirmed, ClearYourExam: https://clearyourexam.com/current-affairs/government-extends-startup-india-seed-fund-scheme-until-2028
+- Fund of Funds 2.0, Newsonair: https://newsonair.gov.in/dpiit-issues-operational-guidelines-for-rs-10000-crore-startup-india-fund-of-funds-2-0/
+
+
+================================================================
+REMOVE EVERYTHING BELOW BEFORE PUBLISHING
+================================================================
+
+WHAT THE REVIEWER MUST CHECK
+1. SCHEME STATUS: most important. Open the official SISFS portal and DPIIT notices on the publishing day. I read the deadline from a search result of the portal, because the page would not open for me. If it has reopened or been extended, this blog must be rewritten.
+2. ₹20 lakh and ₹50 lakh limits, the ₹945 crore outlay and the ₹5 crore incubator limit: confirm these from the official guidelines.
+3. Credit Guarantee Scheme for Startups: I left the limit out because I could not confirm it. Add it if you verify it.
+4. Selected startups: "disbursements are continuing" comes from one secondary source.
+5. State schemes: consider adding the specific Gujarat scheme, once you check it. It would help your Gujarat readers.
+6. Are PMEGP, Mudra and CGTMSE described correctly for this audience?
+
+BEFORE IT GOES LIVE
+- ALSO CHECK YOUR SERVICE PAGES: /services/sisfs and /services/startup-seed-fund must not suggest that applications are open if they are closed.
+- Add a real author or reviewer name, only if that person actually reviewed it.
+- Make the cover image.

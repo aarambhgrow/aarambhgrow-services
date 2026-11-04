@@ -1,5 +1,6 @@
 import CgtmseLoanScheme, { metadata as cgtmseLoanScheme } from "./cgtmse-loan-scheme-2026.mdx";
 import CgtmseVsMudra, { metadata as cgtmseVsMudra } from "./cgtmse-vs-mudra-loan.mdx";
+import SeedFundStatus, { metadata as seedFundStatus } from "./startup-india-seed-fund-scheme-status-2026.mdx";
 
 /*
   Blog registry. To publish a post: add an .mdx file in this folder with an
@@ -8,6 +9,7 @@ import CgtmseVsMudra, { metadata as cgtmseVsMudra } from "./cgtmse-vs-mudra-loan
 const entries = [
   { slug: "cgtmse-loan-scheme-2026", metadata: cgtmseLoanScheme, Content: CgtmseLoanScheme },
   { slug: "cgtmse-vs-mudra-loan", metadata: cgtmseVsMudra, Content: CgtmseVsMudra },
+  { slug: "startup-india-seed-fund-scheme-status-2026", metadata: seedFundStatus, Content: SeedFundStatus },
 ];
 
 /* Newest first. */

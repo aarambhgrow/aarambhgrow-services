@@ -192,6 +192,18 @@ export const Myths = ({ items }) => (
   </div>
 );
 
+/* Red-flag list, for "be careful if…" points. items: [string] */
+export const WarningList = ({ items }) => (
+  <ul className="my-6 space-y-3 rounded-2xl border border-[#b42318]/15 bg-[#fef3f2] p-5 sm:p-6">
+    {items.map((item, i) => (
+      <li key={i} className="flex items-start gap-2.5 text-[15px] leading-7 text-slate-700">
+        <AlertTriangle className="mt-1.5 h-4 w-4 shrink-0 text-[#b42318]" />
+        <span>{item}</span>
+      </li>
+    ))}
+  </ul>
+);
+
 /* Numbered question cards. */
 export const QuestionList = ({ items }) => (
   <div className="my-8 grid gap-3">

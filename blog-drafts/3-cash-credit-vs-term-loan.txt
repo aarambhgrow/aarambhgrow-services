@@ -1,0 +1,208 @@
+STATUS: DRAFT - NOT READY TO PUBLISH. A qualified professional must check it first (see the list at the end).
+Planned publish date: 19 November 2026
+Facts checked up to: 31 October 2026
+
+SEO DETAILS
+Slug: cash-credit-vs-term-loan-msme
+Category: Loan Comparison
+Layout: comparison (versus: "Cash Credit", "Term Loan")
+Read time: 8 min read
+Primary keyword: cash credit vs term loan
+Secondary keywords: difference between cash credit and term loan, CC limit for business, drawing power in cash credit, working capital loan for MSME, collateral-free loan ₹20 lakh RBI
+Title options:
+  A (recommended): Cash Credit vs Term Loan: Which Should Your MSME Choose?
+  B: CC Limit or Term Loan? How MSMEs Should Choose the Right Bank Loan
+  C: Difference Between Cash Credit and Term Loan, With Examples
+SEO title: Cash Credit vs Term Loan: Which Should Your MSME Choose?
+Meta description: Cash credit vs term loan: learn how each works, how drawing power is calculated, what banks ask for, and which suits your MSME's needs.
+Excerpt: Cash credit suits day-to-day working capital, and a term loan suits long-term purchases. Here is how to tell which your business needs, and when you might need both.
+Cover image needed: /blog/cash-credit-vs-term-loan-msme/cover.png
+
+
+# Cash Credit vs Term Loan: Which Should Your MSME Choose?
+
+Choose cash credit for running needs such as stock, raw material and receivables. Choose a term loan for long-term purchases such as machinery, equipment or a business expansion. Cash credit gives you a limit that you draw from as needed, and a term loan gives you a fixed amount that you repay on a schedule.
+
+This guide is for MSME owners who are speaking with a bank, or who are unsure why their business keeps running short of cash. Using the wrong loan for the job is a common cause of cash flow trouble, so it helps to understand the difference before you apply.
+
+KEY TAKEAWAYS
+- Cash credit is for short-term working capital, and it moves up and down with your business.
+- A term loan is for fixed assets or long-term plans, and it is repaid in scheduled instalments.
+- Your cash credit limit depends on drawing power, which is usually linked to stock and receivables.
+- Many growing businesses use both, one for machinery and one for daily operations.
+- Under RBI directions, banks must not take collateral from micro and small enterprises on loans up to ₹20 lakh sanctioned or renewed on or after 1 April 2026.
+
+## Contents
+- Quick comparison
+- How cash credit works
+- How a term loan works
+- Which one to choose
+- When to use both
+- Collateral rules
+- Documents
+- Common mistakes
+- FAQs
+
+
+## Cash Credit vs Term Loan: Quick Comparison
+
+| Point | Cash credit | Term loan |
+| What you get | A limit to draw from | A fixed amount, usually up front |
+| Best used for | Stock, raw material, receivables and daily expenses | Machinery, equipment, premises and expansion |
+| How you repay | Money moves in and out of the account | Regular instalments, usually EMIs |
+| Interest | Usually on the amount you use | Usually on the outstanding loan |
+| Tenure | Usually reviewed or renewed periodically | Fixed period |
+| Bank monitoring | Regular stock and receivable statements | Mainly repayment and asset use |
+| Main advantage | Flexible | Predictable |
+| Main risk | Limit falls if your stock or receivables fall | Fixed payment even in slow months |
+
+
+## How Does Cash Credit Work?
+
+Cash credit, or a CC limit, works like a business account you can overdraw up to an approved amount. The sanctioned limit is the maximum, but what you can actually use depends on your drawing power.
+
+Drawing power is usually worked out from your stock and eligible receivables, less your creditors, after the bank keeps a margin. Here is a simple example:
+
+| Item | Amount |
+| Stock value | ₹40 lakh |
+| Bank's margin (example: 25%) | ₹10 lakh |
+| Drawing power | ₹30 lakh |
+
+Suppose the sanctioned limit in this example is ₹50 lakh. The business can still draw only ₹30 lakh for now. If stock falls to ₹20 lakh, drawing power falls to ₹15 lakh, and the business may have to bring the balance down.
+
+This catches many owners by surprise. Your sanctioned limit is not always the money you can use. Banks usually ask for regular stock statements so that they can update your drawing power, and margins and rules vary by bank.
+
+Cash credit tends to suit businesses with regular stock and a steady flow of sales, such as traders, distributors and manufacturers.
+
+
+## How Does a Term Loan Work?
+
+A term loan gives you a set amount for a stated purpose, and you repay it over an agreed period. The bank may pay a machinery supplier directly and may stage the release for a larger project.
+
+Take a manufacturer buying a ₹25 lakh machine that will be used for many years. A term loan lets it spread the cost over a period in which the machine is earning income. It also gives it a predictable monthly payment to plan around.
+
+The downside is that the instalment stays the same in a slow month. Before you borrow, check whether your normal monthly cash flow can comfortably cover it. Banks often look at this too.
+
+
+## Which Loan Does Your Business Need?
+
+The simplest test is to match how long you need the money with how long the thing you are buying will earn income.
+
+| Your situation | Better fit | Why |
+| Buying festive stock | Cash credit | Stock will turn into cash quickly |
+| Customers pay you after 60 days | Cash credit | You are funding a gap in receipts |
+| Buying a machine | Term loan | It will earn income over several years |
+| Fitting out a new unit | Term loan | It is a long-term investment |
+| Paying salaries during regular collection gaps | Cash credit | This is a day-to-day need, but review why the gap exists |
+| A service business with little stock | Term loan, or an unsecured working capital product | There may be limited stock for drawing power |
+| Clearing losses | Neither, until you understand the cause | A new loan may only delay the problem |
+
+
+## When Should You Use Both?
+
+Many manufacturers need a term loan for the machine and cash credit to buy raw material for it. A new machine that increases production also increases the stock and receivables you must fund.
+
+A common mistake is to plan only for the machine. Before you commit, work out how much extra working capital that higher production will need. If you do not plan for it, a growing business can run out of cash even when orders are strong.
+
+
+## Do You Need Collateral?
+
+This depends on the loan, your category and your bank. Here are the three rules and facts to know:
+
+- **Up to ₹20 lakh for micro and small enterprises.** Under the Reserve Bank of India's February 2026 directions, banks must not accept collateral security on such loans sanctioned or renewed on or after 1 April 2026. Banks may raise this to ₹25 lakh based on the unit's track record and finances.
+- **Voluntary gold or silver.** A voluntary pledge of gold or silver within the collateral-free limit is not treated as a violation of the rule.
+- **Larger loans.** Banks may ask for collateral, or use a guarantee such as [CGTMSE](/blogs/cgtmse-loan-scheme-2026), which can support larger collateral-free MSME credit.
+
+The rule removes collateral. It does not guarantee a loan. The bank still decides whether your business can repay, and it can still take a charge on the stock or asset financed, depending on its policy. If a bank asks for collateral on a smaller loan, ask politely how this fits the RBI directions and your eligibility.
+
+
+## What Documents Do Banks Usually Ask For?
+
+Requirements vary by bank and loan size.
+
+CHECKLIST: COMMON TO BOTH
+[ ] KYC of the business and its owners
+[ ] Business registration, Udyam and GST certificates, where applicable
+[ ] Income tax returns and financial statements
+[ ] GST returns
+[ ] Bank statements
+[ ] Details of existing loans
+
+CHECKLIST: EXTRA FOR CASH CREDIT
+[ ] Stock statement
+[ ] List of receivables and creditors, with ageing
+[ ] Estimate of your working capital need
+
+CHECKLIST: EXTRA FOR A TERM LOAN
+[ ] Quotation for the machinery or asset
+[ ] Project report with repayment projections
+[ ] Details of your own contribution
+
+
+## Common Mistakes to Avoid
+
+- Using cash credit to buy a machine, then finding your working capital is stuck.
+- Treating the sanctioned limit as money you can always use.
+- Submitting stock statements late, or with figures that do not match your books.
+- Looking only at the interest rate, and ignoring processing, renewal and inspection charges.
+- Taking a term loan with an EMI that only works in your best month.
+- Not planning for the extra working capital a new machine will need.
+
+
+## Frequently Asked Questions
+
+### What is the main difference between cash credit and a term loan?
+Cash credit gives you a limit to draw from as needed, usually for working capital, and the balance moves as your business buys and sells. A term loan gives you a fixed amount for a stated purpose, such as machinery, and you repay it in scheduled instalments.
+
+### Is interest on cash credit charged on the full limit?
+Interest is usually charged on the amount you use, not on the full sanctioned limit. Banks may also charge processing, renewal or other fees, and some may apply a charge for unused limits. Check your sanction letter for the exact terms, as these differ from bank to bank.
+
+### What is drawing power in cash credit?
+Drawing power is the amount you can actually use at a given time. It is usually based on your stock and eligible receivables, less creditors, after the bank's margin. It can be lower than your sanctioned limit, and it changes when your stock or receivables change.
+
+### Can I get a collateral-free loan for my MSME?
+Under RBI directions, banks must not take collateral from micro and small enterprises on loans up to ₹20 lakh sanctioned or renewed on or after 1 April 2026. Larger amounts may be supported by schemes such as CGTMSE. The bank still assesses whether your business can repay.
+
+### Can a service business get cash credit?
+It can be harder, because cash credit is usually linked to stock and receivables. A service business with strong receivables may qualify under a bank's policy, and others may look at an overdraft or a working capital term loan. Ask your bank which product suits your records.
+
+### Can AarambhGrow get my loan sanctioned?
+No one outside the bank can promise a sanction, and the final decision belongs to the lender. AarambhGrow can help you assess what you need, organise your documents and prepare projections, so that you approach the bank with a clearer application.
+
+
+## Final Takeaway
+
+In the cash credit vs term loan decision, the purpose of the money usually gives you the answer. Use cash credit for needs that turn back into cash quickly, and a term loan for assets that earn income over the years. If you are growing, plan for both together, and test the repayment against a normal month instead of your best one.
+
+CALL TO ACTION
+Heading: Not sure which loan your business needs?
+Text: AarambhGrow can review your working capital and expansion plans, and help you prepare for a conversation with your bank.
+Button: Explore CC and term loan support
+Link: /services/cc-term-loans
+
+
+## Sources
+
+This article is educational and should not be treated as a substitute for financial, legal or tax advice. Rules, rates and bank policies can change. Review the latest official information and your lender's terms before applying.
+
+- Reserve Bank of India, Lending to MSME Sector (Amendment) Directions, 2026: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13290
+- Cash credit and drawing power, IIFL: https://www.iifl.com/index.php/blogs/business-loan/cash-credit-business-loan
+- MSME overdraft vs term loan, DealPlexus: https://www.dealplexus.com/blog/msme-overdraft-vs-term-loan
+- Term loan and cash credit, Poonawalla Fincorp: https://poonawallafincorp.com/blogs/financial-insights/key-difference-between-term-loan-and-cash-credit
+
+
+================================================================
+REMOVE EVERYTHING BELOW BEFORE PUBLISHING
+================================================================
+
+WHAT THE REVIEWER MUST CHECK
+1. RBI collateral rule: I read the RBI notification directly. Please check how it applies to a charge on financed stock or assets, because that sentence is my reading and needs a banker's or CA's view.
+2. Interest on the amount used: I found no source stating this directly for cash credit, though it is widely understood. Please confirm it, along with the "charge for unused limits" point.
+3. Drawing power example: this is my own illustration, based on a published worked example, with a 25% margin. Margins and the treatment of receivables vary by bank.
+4. All examples and the "which loan" table are my own illustrations. Your team's real cases would be better.
+5. Service business FAQ: confirm the wording.
+6. Sources: most are lender or commercial websites. Add a stronger source for cash credit basics if you have one.
+
+BEFORE IT GOES LIVE
+- Add a real author or reviewer name, only if that person actually reviewed it.
+- Make the cover image.

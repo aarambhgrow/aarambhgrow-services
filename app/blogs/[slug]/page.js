@@ -4,13 +4,15 @@ import Navbar from "../../components/layout/Navbar";
 import Footer from "../../components/layout/Footer";
 import JsonLd from "../../components/seo/JsonLd";
 import ArticleLayout from "../../components/blog/ArticleLayout";
+import { hasFile } from "../../components/blog/CoverImage";
 import { getPost, posts } from "../../../content/blog";
 import { DEFAULT_OG_IMAGE, FULL_ROBOTS, ORGANIZATION_ID, SITE_URL, breadcrumbList, pageMetadata } from "../../lib/seo";
 
 export const dynamicParams = false;
 
-/* The post cover doubles as its share image; fall back to the site default. */
-const shareImage = (post) => (post.cover ? `${SITE_URL}${post.cover}` : DEFAULT_OG_IMAGE);
+/* The post cover doubles as its share image; fall back to the site default until the file exists. */
+const hasCover = (post) => hasFile(post.cover);
+const shareImage = (post) => (hasCover(post) ? `${SITE_URL}${post.cover}` : DEFAULT_OG_IMAGE);
 
 export function generateStaticParams() {
   return posts.map(({ slug }) => ({ slug }));
@@ -31,7 +33,7 @@ export async function generateMetadata({ params }) {
   });
 
   // pageMetadata declares 1200x630; covers are 16:9, so let crawlers read the real size.
-  const images = post.cover ? [{ url: shareImage(post), alt: post.title }] : metadata.openGraph.images;
+  const images = hasCover(post) ? [{ url: shareImage(post), alt: post.title }] : metadata.openGraph.images;
 
   return {
     ...metadata,

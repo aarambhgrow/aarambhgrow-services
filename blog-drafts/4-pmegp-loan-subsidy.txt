@@ -1,0 +1,212 @@
+STATUS: DRAFT - NOT READY TO PUBLISH. A qualified professional must check it first (see the list at the end).
+Planned publish date: 26 November 2026
+Facts checked up to: 31 October 2026
+
+SEO DETAILS
+Slug: pmegp-loan-subsidy-eligibility-2026
+Category: Government Schemes
+Layout: guide
+Read time: 9 min read
+Primary keyword: PMEGP loan subsidy
+Secondary keywords: PMEGP eligibility, PMEGP subsidy rate, PMEGP project cost limit, PMEGP loan for new business, PMEGP margin money, PMEGP 2026
+Title options:
+  A (recommended): PMEGP Loan 2026: Subsidy Rates, Eligibility and What You Actually Receive
+  B: PMEGP Subsidy Explained: How the 15% to 35% Margin Money Really Works
+  C: PMEGP Scheme 2026: Who Qualifies and How to Apply
+SEO title: PMEGP Loan 2026: Subsidy Rates, Eligibility & How It Works
+Meta description: PMEGP loan guide for 2026: subsidy rates of 15% to 35%, project limits, eligibility, worked examples and how margin money really works.
+Excerpt: PMEGP can cover 15% to 35% of a new micro enterprise's project cost, but the subsidy does not reach you as cash. Here is how it works, with worked examples.
+Cover image needed: /blog/pmegp-loan-subsidy-eligibility-2026/cover.png
+
+
+# PMEGP Loan 2026: Subsidy Rates, Eligibility and What You Actually Receive
+
+The Prime Minister's Employment Generation Programme (PMEGP) is a bank loan with a margin money subsidy for new micro enterprises outside farming. Published rates run from 15% to 35% of the project cost, and project limits are ₹50 lakh for manufacturing and ₹20 lakh for services. The subsidy is not cash in your hand. It is kept in a deposit for a set period before it is adjusted against your loan.
+
+This guide is for first-time entrepreneurs in India who want to know whether they may qualify and what the subsidy is really worth. It includes worked examples and points out what to confirm before you rely on any number.
+
+KEY TAKEAWAYS
+- PMEGP is for new micro enterprises, and existing units generally do not qualify for a first loan.
+- Project limits: ₹50 lakh for manufacturing and ₹20 lakh for services, per a government release. Budget 2026-27 mentions higher limits, so check the latest guidelines.
+- Subsidy: 15% to 25% for general applicants, and 25% to 35% for special category applicants, depending on rural or urban location.
+- You put in your own contribution, and the bank provides the rest.
+- The subsidy is generally held in a term deposit for 3 years.
+- Check the current position with KVIC or your bank before you apply.
+
+## Contents
+- Current status
+- Subsidy rates
+- How margin money works
+- Worked examples
+- Eligibility
+- How to apply
+- Common mistakes
+- FAQs
+
+
+## Is PMEGP Still Running in 2026?
+
+Here is what we found, as of the end of October 2026:
+
+- The last formal approval we could find covered five years, from 2021-22 to 2025-26.
+- Budget 2026-27 material describes PMEGP as expanded, with higher project costs and more activities, but the release we saw did not give the new limits.
+- A government release reports that ₹1,000 crore of margin money subsidy was released in 2026, and that PMEGP supported 25,895 micro enterprises so far during 2026-27.
+
+So the scheme appears to be operating, but we could not find a formal notice of the terms for 2026-27. Before you pay for a project report or apply, check the current guidelines on the KVIC portal or with your bank or district office.
+
+
+## What Is the PMEGP Subsidy Rate?
+
+These rates are from the government's release on the 2021-26 cycle:
+
+| Applicant | Urban area | Rural area |
+| General category | 15% | 25% |
+| Special category | 25% | 35% |
+
+Special categories are generally understood to include SC, ST, OBC, minorities, women, ex-servicemen, persons with disabilities and some others. Check the current list.
+
+Project limits, as stated in a government release:
+
+| Sector | Maximum project cost |
+| Manufacturing | ₹50 lakh |
+| Service or business | ₹20 lakh |
+
+
+## How Does the Margin Money Subsidy Actually Work?
+
+This is the point people most often misunderstand. The subsidy is not paid into your account to spend.
+
+1. You bring your own contribution, generally 10% for general applicants and 5% for special category applicants.
+2. The bank sanctions the loan for the rest of the project cost.
+3. After the required steps, the margin money subsidy is released through the bank.
+4. The subsidy is generally kept in a term deposit, usually for 3 years.
+5. If your unit meets the conditions, it is then adjusted against your loan.
+
+So you still need to service your loan and run the unit from the start. The benefit comes later, by reducing what you owe. Your bank will explain how it charges interest on the deposit-backed part of the loan, so ask about this.
+
+
+## PMEGP Worked Examples
+
+These examples are for illustration and use the rates above. Your bank's calculation may differ.
+
+**Example 1: General applicant, urban area, ₹25 lakh manufacturing project**
+
+| Item | Amount |
+| Project cost | ₹25,00,000 |
+| Your contribution (10%) | ₹2,50,000 |
+| Bank finance (90%) | ₹22,50,000 |
+| Margin money subsidy (15%) | ₹3,75,000 |
+
+**Example 2: Special category applicant, rural area, ₹25 lakh manufacturing project**
+
+| Item | Amount |
+| Project cost | ₹25,00,000 |
+| Your contribution (5%) | ₹1,25,000 |
+| Bank finance (95%) | ₹23,75,000 |
+| Margin money subsidy (35%) | ₹8,75,000 |
+
+The same project earns a much larger subsidy in the second case. Note that you still need to borrow the larger amount at the start, and the subsidy reduces your loan only after the conditions are met.
+
+
+## Who Is Eligible for PMEGP?
+
+Check the current guidelines, but these are the main conditions:
+
+- You must be at least 18 years old.
+- The project must be a new enterprise. Existing units generally do not qualify.
+- The activity must not be on the scheme's negative list.
+- For larger projects, you generally need to have passed Class VIII. Published thresholds are above ₹10 lakh for manufacturing and above ₹5 lakh for services.
+- Entrepreneurship Development Programme (EDP) training is generally needed before the subsidy can be released. Check whether it applies to your project size.
+- Self-help groups, certain institutions and trusts may qualify under specified conditions.
+
+Published guides also describe a second loan to upgrade successful existing PMEGP units, with a lower subsidy. If you already have a unit, ask about this separately, and do not assume you can take a new first loan.
+
+
+## How Do You Apply for PMEGP?
+
+1. **Confirm the current rules.** Check limits and eligibility with KVIC or your bank.
+2. **Choose your activity and location.** The category and area decide your subsidy rate.
+3. **Prepare a project report.** It should show costs, sales, profit and how you will repay the loan.
+4. **Apply online.** Use the PMEGP e-portal on the KVIC website. There is no need to go through an agent.
+5. **Complete the review.** Your application goes to the implementing agency and then to a bank.
+6. **Complete the EDP training,** if it applies to you.
+7. **Receive the sanction.** The bank checks your project and makes its own lending decision.
+8. **Start the unit and meet the conditions.** Keep records, as the subsidy adjustment depends on this.
+
+Being forwarded by an agency does not mean that the bank must lend. The bank makes its own decision, so your project report needs to stand up to a banker's questions.
+
+
+## Common PMEGP Mistakes
+
+- Treating the subsidy as free cash when planning your finances.
+- Applying with an existing business without checking whether it qualifies.
+- Copying a generic project report that does not match your business or location.
+- Assuming you will get 35% without checking your category and area.
+- Choosing an activity without checking the negative list.
+- Skipping the required training, and delaying your subsidy.
+- Forgetting that you must also fund your working capital.
+- Paying anyone who promises a guaranteed subsidy.
+
+
+## Frequently Asked Questions
+
+### What is the maximum subsidy under PMEGP?
+Published rates go up to 35% of the project cost, for special category applicants in rural areas. General applicants get 15% in urban areas and 25% in rural areas. Actual amounts depend on your project cost, category and location, and the latest guidelines may change these figures.
+
+### Can an existing business apply for PMEGP?
+Generally no. PMEGP is meant for setting up new micro enterprises, so an existing unit usually does not qualify for a first loan. Existing PMEGP units that have performed well may be able to seek a second loan for upgrading. Confirm this with KVIC or your bank.
+
+### Is the PMEGP subsidy paid in cash?
+No. The margin money subsidy is generally held in a term deposit, usually for 3 years, and is then adjusted against your loan if the conditions are met. It reduces what you owe later, so you still need enough cash to run the unit from the start.
+
+### How much do I have to contribute under PMEGP?
+Published guides put the contribution at 10% of the project cost for general applicants and 5% for special category applicants. The bank funds the rest, subject to its own assessment. Confirm your contribution in the current guidelines, and with your bank, before you finalise your project report.
+
+### Is PMEGP available in 2026-27?
+Government releases report that PMEGP subsidy was still being released during 2026-27, and Budget 2026-27 material mentions an expanded scheme. We could not find a formal notice of the current terms. Check the KVIC portal or ask your bank before applying or paying for a report.
+
+### Can AarambhGrow guarantee my PMEGP subsidy?
+No. Selection, loan sanction and subsidy decisions rest with the relevant agencies and banks. AarambhGrow is a private consultancy, not a government body. We can help you assess your eligibility and prepare your project report and documents, so that you know where you stand.
+
+
+## Final Takeaway
+
+A PMEGP loan can make a new micro enterprise more affordable, but only if you plan for how the subsidy actually works. Confirm the current rules, work out your own contribution and working capital, and treat the subsidy as a later reduction in your loan. Then test whether the project still works on those numbers.
+
+CALL TO ACTION
+Heading: Planning a new unit under PMEGP?
+Text: AarambhGrow can help you check your eligibility and prepare a clear project report. The final decision stays with the agencies and the bank.
+Button: Explore PMEGP loan support
+Link: /services/pmegp-loan
+
+
+## Sources
+
+This article is educational and should not be treated as a substitute for financial, legal or tax advice. Scheme terms, limits and rates can change. Review the latest official guidelines before applying.
+
+- KVIC PMEGP e-portal and guidelines: https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Revised_PMEGP_Scheme_Guidelines_07122023_compressed.pdf
+- PIB, continuation over 2021-22 to 2025-26: https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1829437&reg=48&lang=2
+- PIB, ₹1,000 crore margin money subsidy release: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2329819&reg=1&lang=1
+- PIB, Union Budget 2026-27 on MSMEs: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2228306&reg=3&lang=2
+- PIB, rural and semi-urban MSMEs: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238984&reg=3&lang=1
+- myScheme, PMEGP: https://www.myscheme.gov.in/schemes/pmegp
+- Cashfree, PMEGP rates and eligibility: https://www.cashfree.com/blog/pmegp-scheme-subsidy-rates-eligibility-how-to-apply/
+
+
+================================================================
+REMOVE EVERYTHING BELOW BEFORE PUBLISHING
+================================================================
+
+WHAT THE REVIEWER MUST CHECK
+1. CURRENT TERMS: most important. I could not open the KVIC guidelines or find a formal 2026-27 continuation notice. Get the current guideline and check every number in this blog against it.
+2. Project limits: Budget 2026-27 says limits were raised, but gives no figures. If ₹50 lakh and ₹20 lakh have changed, update the takeaways, tables, examples and meta description.
+3. Bank finance, own contribution and the examples: published guides often present bank finance as 90% or 95% of cost. Check how the subsidy and loan actually work together, and how interest applies.
+4. Subsidy rates: the 15/25 and 25/35 rates come from PIB. Some websites differ for special category applicants.
+5. Special category list, Class VIII rule, EDP training rule, and second loan: these come from secondary sources, and they conflict in places. I left out the EDP duration and second-loan numbers on purpose.
+6. 3-year deposit and adjustment rules: confirm the wording and conditions.
+7. "Must be at least 18", "self-help groups": from my knowledge and secondary sources. Please confirm.
+8. Date of the ₹1,000 crore release: I read this from a search result. The page would not open for me, so please confirm the date and figures.
+
+BEFORE IT GOES LIVE
+- Add a real author or reviewer name, only if that person actually reviewed it.
+- Make the cover image.
