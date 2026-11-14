@@ -63,3 +63,65 @@ html[data-sparkler],
 html[data-sparkler] * {
   cursor: none !important;
 }
+
+/*
+  Chat (app/components/chatbot, the same ARTHIQ chat as the Euroasia site).
+  The widget's own button would be a 60px circle 24px from the corner on
+  desktop, 16px below 1024px (offsets set in FundingChatbot.jsx); these keep
+  the mascot button and the pill lined up with that.
+*/
+
+/* Mascot as the chat button (ChatLauncher.jsx). The 88px box is offset so
+   its body sits where the widget's 60px button would be. */
+.chat-launcher {
+  right: calc(24px - 14px);
+  bottom: calc(24px - 10px);
+}
+
+@media (max-width: 1023.98px) {
+  .chat-launcher {
+    right: calc(16px - 14px);
+    bottom: calc(16px + env(safe-area-inset-bottom) - 10px);
+  }
+}
+
+/* Phones: the open chat fills the screen, so the button steps aside. */
+@media (max-width: 640px) {
+  .chat-launcher[aria-expanded="true"] {
+    display: none;
+  }
+}
+
+/* "N people chatting with ARTHIQ" pill (ChatPresence.jsx), left of the button */
+.chat-presence {
+  right: calc(24px + 60px + 12px);
+  bottom: calc(24px + 10px);
+  font-family: var(--chat-font-body), "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@media (max-width: 1023.98px) {
+  .chat-presence {
+    right: calc(16px + 60px + 10px);
+    bottom: calc(16px + env(safe-area-inset-bottom) + 10px);
+  }
+}
+
+@keyframes livePulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.live-pulse {
+  animation: livePulse 2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .live-pulse {
+    animation: none !important;
+  }
+}

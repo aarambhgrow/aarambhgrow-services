@@ -17,10 +17,10 @@
 */
 export const DIWALI = {
   /* Master switch. `false` removes the whole feature, previews included. */
-  enabled: true,
+  enabled: false,
 
   /* Preview override: show Diwali even outside the dates below. */
-  forceDiwali: true,
+  forceDiwali: false,
 
   /* First and last day, inclusive, as read on a clock in `timeZone`. Diwali is Sun 8 Nov 2026. */
   startDate: "2026-11-01",

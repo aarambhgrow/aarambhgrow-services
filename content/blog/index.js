@@ -1,15 +1,40 @@
-import CgtmseLoanScheme, { metadata as cgtmseLoanScheme } from "./cgtmse-loan-scheme-2026.mdx";
-import CgtmseVsMudra, { metadata as cgtmseVsMudra } from "./cgtmse-vs-mudra-loan.mdx";
-import SeedFundStatus, { metadata as seedFundStatus } from "./startup-india-seed-fund-scheme-status-2026.mdx";
-
+import CgtmseLoanScheme, {
+  metadata as cgtmseLoanScheme,
+} from "./cgtmse-loan-scheme-2026.mdx";
+import CgtmseVsMudra, {
+  metadata as cgtmseVsMudra,
+} from "./cgtmse-vs-mudra-loan.mdx";
+import SeedFundStatus, {
+  metadata as seedFundStatus,
+} from "./startup-india-seed-fund-scheme-status-2026.mdx";
+import LlpRegistration, {
+  metadata as llpRegistration,
+} from "./llp-registration-india-2026.mdx";
 /*
   Blog registry. To publish a post: add an .mdx file in this folder with an
   `export const metadata` block, then register it here with its slug.
 */
 const entries = [
-  { slug: "cgtmse-loan-scheme-2026", metadata: cgtmseLoanScheme, Content: CgtmseLoanScheme },
-  { slug: "cgtmse-vs-mudra-loan", metadata: cgtmseVsMudra, Content: CgtmseVsMudra },
-  { slug: "startup-india-seed-fund-scheme-status-2026", metadata: seedFundStatus, Content: SeedFundStatus },
+  {
+    slug: "cgtmse-loan-scheme-2026",
+    metadata: cgtmseLoanScheme,
+    Content: CgtmseLoanScheme,
+  },
+  {
+    slug: "cgtmse-vs-mudra-loan",
+    metadata: cgtmseVsMudra,
+    Content: CgtmseVsMudra,
+  },
+  {
+    slug: "startup-india-seed-fund-scheme-status-2026",
+    metadata: seedFundStatus,
+    Content: SeedFundStatus,
+  },
+  {
+    slug: "llp-registration-india-2026",
+    metadata: llpRegistration,
+    Content: LlpRegistration,
+  },
 ];
 
 /* Newest first. */
@@ -23,4 +48,8 @@ export const getPost = (slug) => {
 };
 
 export const formatDate = (date) =>
-  new Date(date).toLocaleDateString("en-IN", { day: "numeric", month: "long", year: "numeric" });
+  new Date(date).toLocaleDateString("en-IN", {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+  });

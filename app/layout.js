@@ -99,6 +99,7 @@ export default function RootLayout({ children }) {
       )}
       <body suppressHydrationWarning className="min-h-full flex flex-col">
         <ClientLayout>{children}</ClientLayout>
+        {/* ARTHIQ, the AI funding assistant (same chat as the Euroasia site, served from chatbot.euroasia.cloud) */}
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-EM96DTH4FJ" strategy="afterInteractive" />
         <Script id="google-analytics" strategy="afterInteractive">
           {`
