@@ -10,11 +10,25 @@ import SeedFundStatus, {
 import LlpRegistration, {
   metadata as llpRegistration,
 } from "./llp-registration-india-2026.mdx";
+import PmegpLoan, { metadata as pmegpLoan } from "./pmegp-loan-2026.mdx";
+import PmegpVsMudra, {
+  metadata as pmegpVsMudra,
+} from "./pmegp-vs-mudra-loan.mdx";
 /*
   Blog registry. To publish a post: add an .mdx file in this folder with an
   `export const metadata` block, then register it here with its slug.
 */
 const entries = [
+  {
+    slug: "pmegp-loan-2026",
+    metadata: pmegpLoan,
+    Content: PmegpLoan,
+  },
+  {
+    slug: "pmegp-vs-mudra-loan",
+    metadata: pmegpVsMudra,
+    Content: PmegpVsMudra,
+  },
   {
     slug: "cgtmse-loan-scheme-2026",
     metadata: cgtmseLoanScheme,
